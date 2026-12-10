@@ -6,7 +6,7 @@ Self-employed since 2022, mostly TypeScript and Go, with a fair amount of my tim
 
 ## What I'm working on
 
-**[Vinto](https://vinto.music)** &nbsp;<a href="https://github.com/invaliduser231/Vinto-Music"><img alt="Vinto stars" src="https://img.shields.io/github/stars/invaliduser231/Vinto-Music?style=flat-square&label=stars&color=7aa2f7" align="absmiddle"></a><br>
+**[Vinto](https://vinto.music)** &nbsp;<a href="https://github.com/invaliduser231/Vinto-Music"><img alt="Vinto stars" src="https://img.shields.io/github/stars/invaliduser231/Vinto-Music?style=flat-square&label=stars&color=7aa2f7" align="absmiddle"></a> <a href="https://vinto.music"><img alt="Vinto communities" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdashboard.vinto.music%2Fapi%2Fstats&query=%24.guilds&label=communities&color=ff2d78&cacheSeconds=3600&style=flat-square" align="absmiddle"></a><br>
 Self-hosted music bot for Fluxer. Plays from YouTube, SoundCloud, Deezer and radio, mirrors metadata from Spotify and Apple Music, and keeps queues, history and taste data in MongoDB. TypeScript.
 
 **[Portlyn](https://github.com/Portlyn/Portlyn)** &nbsp;<a href="https://github.com/Portlyn/Portlyn"><img alt="Portlyn stars" src="https://img.shields.io/github/stars/Portlyn/Portlyn?style=flat-square&label=stars&color=7aa2f7" align="absmiddle"></a><br>
