@@ -2,43 +2,63 @@
 
 Freelance developer from Fürth, Germany. I build web software and the servers it runs on.
 
-## About
+Self-employed since 2022, mostly TypeScript and Go, with a fair amount of my time spent on the operations side. I like taking something from the first commit to a deployed service and then keeping it alive. Most of my code lives in private repos and on my own Forgejo, so this profile only shows a slice of it.
 
-Self-employed since 2022, mostly TypeScript and Go, with a fair amount of my time spent on the operations side. I like taking something from the first commit to a deployed service and then keeping it alive. Most of my code lives in private repos and on my own Gitea, so this profile only shows a slice of it.
+## What I'm working on
 
-Reach me at rainer@schnittert.com, or see the client side of my work at [software-schnittert.com](https://software-schnittert.com).
+**[Vinto](https://vinto.music)** &nbsp;<a href="https://github.com/invaliduser231/Vinto-Music"><img alt="Vinto stars" src="https://img.shields.io/github/stars/invaliduser231/Vinto-Music?style=flat-square&label=stars&color=7aa2f7" align="absmiddle"></a><br>
+Self-hosted music bot for Fluxer. Plays from YouTube, SoundCloud, Deezer and radio, mirrors metadata from Spotify and Apple Music, and keeps queues, history and taste data in MongoDB. TypeScript.
 
-## Projects
+**[Portlyn](https://github.com/Portlyn/Portlyn)** &nbsp;<a href="https://github.com/Portlyn/Portlyn"><img alt="Portlyn stars" src="https://img.shields.io/github/stars/Portlyn/Portlyn?style=flat-square&label=stars&color=7aa2f7" align="absmiddle"></a><br>
+Self-hosted reverse proxy and zero-trust control plane. Routing, access control, auth, certificates and observability in one stack. Go and Next.js.
 
-[Vinto-Music](https://github.com/invaliduser231/Vinto-Music) is a self-hosted music bot for Fluxer. It plays from YouTube, SoundCloud, Deezer and radio, mirrors metadata from Spotify and Apple Music, and keeps queues, history and taste data in MongoDB. TypeScript.
+**[fluxer-go](https://github.com/invaliduser231/fluxer-go)** &nbsp;<a href="https://invaliduser231.github.io/fluxer-go/"><img alt="fluxer-go docs" src="https://img.shields.io/badge/docs-pages-7aa2f7?style=flat-square" align="absmiddle"></a><br>
+Go library for the Fluxer API: REST, gateway, voice, cache, and a fake server so bots can be tested without a live connection.
 
-[Portlyn](https://github.com/Portlyn/Portlyn), a self-hosted reverse proxy and zero-trust control plane in Go and Next.js. Routing, access control, auth, certificates and observability in one stack.
+**[Maxwell](https://github.com/invaliduser231/maxwell)**<br>
+Moderation bot for Fluxer communities with cases, a report and appeal inbox, AutoMod, backups and a web dashboard for all settings. TypeScript and PostgreSQL.
 
-[fluxer.name](https://fluxer.name), a customizable profile page service for Fluxer, in the spirit of guns.lol.
+**[fluxer.name](https://fluxer.name)**<br>
+Customizable profile pages for Fluxer users.
 
-Cofyndr, a matching platform for founders, investors and talent. Still in development.
+## On the side
+
+[Alchemy Reforged](https://github.com/invaliduser231/AlchemyReforged) and [Skill Tree Reforged](https://github.com/invaliduser231/SkillTreeReforged), two Witcher 3 mods that let you choose between the Remastered rules and the old ones for alchemy and skill unlocks.
 
 ## Stack
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,go,rust,py,java,nodejs,nextjs,postgres,mongodb,docker,linux&theme=dark">
+  <img alt="TypeScript, Go, Rust, Python, Java, Node.js, Next.js, PostgreSQL, MongoDB, Docker, Linux" src="https://skillicons.dev/icons?i=ts,go,rust,py,java,nodejs,nextjs,postgres,mongodb,docker,linux&theme=light">
+</picture>
+
+Hosting runs on Proxmox with Docker behind Portlyn, CI on my own Forgejo.
+
+## Numbers
+
 <p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square" />
-  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=flat-square" />
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white&style=flat-square" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square" />
-  <img alt="Java" src="https://img.shields.io/badge/Java%20%2F%20Spring-6DB33F?logo=springboot&logoColor=white&style=flat-square" />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white&style=flat-square" />
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=flat-square" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square" />
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white&style=flat-square" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/invaliduser231/invaliduser231/output/stats-dark.svg">
+    <img alt="GitHub stats" src="https://raw.githubusercontent.com/invaliduser231/invaliduser231/output/stats-light.svg" height="165">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/invaliduser231/invaliduser231/output/langs-dark.svg">
+    <img alt="Most used languages" src="https://raw.githubusercontent.com/invaliduser231/invaliduser231/output/langs-light.svg" height="165">
+  </picture>
 </p>
 
-TypeScript and Go day to day, with Python, Java and Rust in the mix depending on the project. Node.js and Next.js on the web side, PostgreSQL and MongoDB for data, and Docker, Traefik and Proxmox for hosting. I self-host my CI on Gitea and Drone.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=invaliduser231&background=0D1117&border=30363D&stroke=30363D&ring=7AA2F7&fire=7AA2F7&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=7AA2F7&sideLabels=8B949E&dates=8B949E">
+  <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=invaliduser231&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=2F5BD3&fire=2F5BD3&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=2F5BD3&sideLabels=59636E&dates=59636E">
+</picture>
 
-## Stats
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/invaliduser231/invaliduser231/output/snake-dark.svg">
+  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/invaliduser231/invaliduser231/output/snake-light.svg" width="100%">
+</picture>
 
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=invaliduser231&theme=tokyonight)
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=invaliduser231&theme=tokyonight)
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=invaliduser231&theme=tokyonight)
+## Contact
 
-![Profile views](https://komarev.com/ghpvc/?username=invaliduser231&color=7aa2f7&style=flat-square)
+rainer@schnittert.com, or [software-schnittert.com](https://software-schnittert.com) for client work.
+
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=invaliduser231&label=profile%20views&color=7aa2f7&style=flat-square">
