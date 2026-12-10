@@ -28,8 +28,8 @@ Customizable profile pages for Fluxer users.
 ## Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,go,rust,py,java,nodejs,nextjs,postgres,mongodb,docker,linux&theme=dark">
-  <img alt="TypeScript, Go, Rust, Python, Java, Node.js, Next.js, PostgreSQL, MongoDB, Docker, Linux" src="https://skillicons.dev/icons?i=ts,go,rust,py,java,nodejs,nextjs,postgres,mongodb,docker,linux&theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cgo%2Crust%2Cpy%2Cjava%2Cnodejs%2Cnextjs%2Cpostgres%2Cmongodb%2Cdocker%2Clinux&theme=dark">
+  <img alt="TypeScript, Go, Rust, Python, Java, Node.js, Next.js, PostgreSQL, MongoDB, Docker, Linux" src="https://skillicons.dev/icons?i=ts%2Cgo%2Crust%2Cpy%2Cjava%2Cnodejs%2Cnextjs%2Cpostgres%2Cmongodb%2Cdocker%2Clinux&theme=light">
 </picture>
 
 Hosting runs on Proxmox with Docker behind Portlyn, CI on my own Forgejo.
