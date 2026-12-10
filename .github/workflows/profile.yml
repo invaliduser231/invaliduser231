@@ -1,0 +1,68 @@
+name: profile cards
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Stats (dark)
+        uses: readme-tools/github-readme-stats-action@v2.1.1
+        with:
+          card: stats
+          options: username=invaliduser231&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&bg_color=0d1117&border_color=30363d&title_color=7aa2f7&icon_color=7aa2f7&text_color=c9d1d9&ring_color=7aa2f7
+          path: dist/stats-dark.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Stats (light)
+        uses: readme-tools/github-readme-stats-action@v2.1.1
+        with:
+          card: stats
+          options: username=invaliduser231&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&bg_color=ffffff&border_color=d0d7de&title_color=2f5bd3&icon_color=2f5bd3&text_color=1f2328&ring_color=2f5bd3
+          path: dist/stats-light.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Languages (dark)
+        uses: readme-tools/github-readme-stats-action@v2.1.1
+        with:
+          card: top-langs
+          options: username=invaliduser231&layout=compact&langs_count=8&hide=html,css&hide_title=true&bg_color=0d1117&border_color=30363d&text_color=c9d1d9
+          path: dist/langs-dark.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Languages (light)
+        uses: readme-tools/github-readme-stats-action@v2.1.1
+        with:
+          card: top-langs
+          options: username=invaliduser231&layout=compact&langs_count=8&hide=html,css&hide_title=true&bg_color=ffffff&border_color=d0d7de&text_color=1f2328
+          path: dist/langs-light.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Contribution snake
+        uses: Platane/snk@v3.5.0
+        with:
+          github_user_name: invaliduser231
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#7aa2f7
+            dist/snake-light.svg?palette=github-light&color_snake=#2f5bd3
+
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v5.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: true
+          jekyll: false
+          commit_message: "chore: update profile cards"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
